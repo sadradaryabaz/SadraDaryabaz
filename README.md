@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-softxare developer who loves coding and coffee
+software developer who loves coding and coffee
 
 🔭 &nbsp;I'm currently working on **I'm Currently working in backend development**  
 🌱 &nbsp;I'm currently learning **AI Engineering**  
